@@ -1,4 +1,8 @@
-# My purpose
+# Project Topic: Deep Learning
+
+# Project Title: What’s Eating My Pets?
+
+# My Purpose
 The purpose of my experiment is to keep my chickens alive. I will build an an early warning system with a raspberry pi with and a camera. I will write a program that detects predators using a convolutional neural network and send my parents na SMS if there is a predator detected near the chicken coop.
 
 # Problem Statement
