@@ -1,6 +1,8 @@
-# Summary
+# My purpose
+The purpose of my experiment is to keep my chickens alive. I will build an an early warning system with a raspberry pi with and a camera. I will write a program that detects predators using a convolutional neural network and send my parents na SMS if there is a predator detected near the chicken coop.
 
 # Problem Statement
+In the Tanque Verde Valley many chicken owners have lost chickens to predators. We have lost over a dozen chickens. We think we lost them to hawks, coyotes, bobcats, and maybe even a raccoon, but we don’t know for sure. We’ve even rebuilt our coop multiple times but have still lost chickens to predators. We hope the Raspberry Pi solution will help us solve this mystery and save our chickens lives.
 
 # Methods
 _Paragraph describing the methods (4-8 sentences)_
