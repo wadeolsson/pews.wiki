@@ -3,9 +3,9 @@
 # Problem Statement
 
 # Methods
-[[Hardware]]
-[[Predator Detection]]
-[[Sending Predator Warnings]]
+* [[Hardware]]
+* [[Predator Detection]]
+* [[Sending Predator Warnings]]
 
 # Testing
 
