@@ -1,4 +1,5 @@
-[[SARSEF Background]]
+# SARSEF Background
+[[SARSEF]]
 # Project Topic: Deep Learning
 
 # Project Title: What’s Eating My Pets?
