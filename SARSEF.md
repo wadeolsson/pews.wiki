@@ -7,3 +7,9 @@ During the Engineering Design Process, designers frequently jump back and forth 
 ## Engineering Robotics, and Computer Science (ER): 
 * Types of Projects -> Categories and Subcategories -> Categories for Elementary School
 Engineering studies the design, manufacture, and operation of machines, structures, processes, and systems. Includes, Aerospace and Aeronautical, Electrical, Mechanical, Civil, Construction, Industrial, Processing, Ground and Naval vehicles. Robotics is studies in which the use of machine intelligence is paramount to reducing the reliance on human intervention such as Biomechanics, Cognitive Systems, Control Theory, Robot Kinematics, Machine Learning. Computer Science is the study and development of technological software and hardware and information processes. Includes: Programming, Algorithms, Databases, Cybersecurity, Artificial Intelligence, Networking and Communications, Computational Science, Computer Graphics, Software Engineering, Programming Languages, Computer System, Operating System.
+
+## Parent Involvement:
+[[https://sarsef.org/schools/teachers/parent-mentor-help/]]
+
+## How to Help your Student:
+[[https://www.sciencebuddies.org/parent-resources/how-to-help-your-student]]
