@@ -1,5 +1,5 @@
 External links
 
-Raspberry Pi
-YOLO
-Twilio
+* Raspberry Pi
+* YOLO
+* Twilio
