@@ -16,7 +16,7 @@ _Note from Wade's dad, Aaryn Olsson: Yesterday I created this github project and
 
 _My contributions can be viewed through the Wiki page history and/or github commit logs._
 
-## _January 8, 2019 (wade)
+## January 8, 2019 (wade)
 got camera + pi.
 
 ![](https://github.com/wadeolsson/pews/raw/master/media/project_photos/new_pi.png)
