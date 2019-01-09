@@ -15,3 +15,6 @@ _Note from Wade's dad, Aaryn Olsson: Yesterday I created this github project and
 ![](https://github.com/wadeolsson/pews/raw/master/media/project_photos/amazon_pi_order.png) 
 
 _My contributions can be viewed through the Wiki page history and/or github commit logs._
+
+## _January 8, 2019 (wade)
+got camera + pi.
