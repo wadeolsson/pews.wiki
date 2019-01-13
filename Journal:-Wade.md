@@ -10,7 +10,7 @@ today my dad set up a git hub repo to collaborate with Kai and Griffin.
 learning about twilleo
 
 ## _January 8, 2019 - from Wade's dad_
-_Note from Wade's dad, Aaryn Olsson: Yesterday I created this github project and added Wade, Griffin, and Kai as collaborators. Today I organized the github project with directories for source code and imagery and started a Wiki to help the young engineers organize their documentation. On Saturday, Jan 5, I ordered a Raspberry Pi 3+ on order with a Night Vision camera from Amazon so we expect that to arrive today. I used the Pi Wade had played with previously for another project so the team will get to work with a brand new Pi with no software installed or hardware configured._
+_Note from Wae's dad, Aaryn Olsson: Yesterday I created this github project and added Wade, Griffin, and Kai as collaborators. Today I organized the github project with directories for source code and imagery and started a Wiki to help the young engineers organize their documentation. On Saturday, Jan 5, I ordered a Raspberry Pi 3+ on order with a Night Vision camera from Amazon so we expect that to arrive today. I used the Pi Wade had played with previously for another project so the team will get to work with a brand new Pi with no software installed or hardware configured._
 
 ![](https://github.com/wadeolsson/pews/raw/master/media/project_photos/amazon_pi_order.png) 
 
