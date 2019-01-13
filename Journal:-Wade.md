@@ -20,3 +20,5 @@ _My contributions can be viewed through the Wiki page history and/or github comm
 got camera + pi.
 
 ![](https://github.com/wadeolsson/pews/raw/master/media/project_photos/new_pi.png)
+## january 13, (first meeting)
+fkgfhgkfhg
