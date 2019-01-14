@@ -22,4 +22,4 @@ got camera + pi.
 ![](https://github.com/wadeolsson/pews/raw/master/media/project_photos/new_pi.png)
 
 ## january 13, (first meeting, 3 hours long.)
-installed and tested camera. installed NOOBS on pi and did reasrch on neural networks. wached yolo wich stands for (you only look once) video.
+installed and tested camera. installed NOOBS on pi and did reasrch on neural networks. wached yolo wich stands for (you only look once) video.yolo is a neural network (wich I've allredy told you about)
