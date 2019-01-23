@@ -23,3 +23,7 @@ got camera + pi.
 
 ## january 13, (first meeting, 3 hours long.)
 installed and tested camera. installed NOOBS on pi and did research on neural networks. watched yolo which stands for (you only look once) video.yolo is a neural network (which I've already told you about.)it identifies objects from photos.yolo is not perfect, yolo can have errors (like it says there is a bobcat but it isn't there or the exact opposite, which is when it says their is one but their isn't one.
+
+## January 22, 2019
+got infra red camera installed. "$%@V^&*$%!" its not working. "FINNALY" got the second camera working, got a picture (I made it look scary.) 
+![](pews/media/project_photos/first-ir-cam-test.jpg)
