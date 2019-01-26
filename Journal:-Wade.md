@@ -27,3 +27,7 @@ installed and tested camera. installed NOOBS on pi and did research on neural ne
 ## January 22, 2019
 got infra red camera installed. "$%@V^&*$%!" its not working. "FINNALY" got the second camera working, got a picture (I made it look scary.) 
 ![](pews/media/project_photos/first-ir-cam-test.jpg)
+
+## January 25, 2019
+we (dad and I) downloaded yolo image detection program, tested a bunch of images, including making a drawing of a person. Predictions took about 25 seconds. That's good. Maybe not fast enough for predators. For all I know, the bobcat might eat the chickens before we can get to it. 
+![](pews/media/test_images/wade-predictions.jpg)
