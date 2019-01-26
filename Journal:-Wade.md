@@ -31,3 +31,4 @@ got infra red camera installed. "$%@V^&*$%!" its not working. "FINNALY" got the 
 ## January 25, 2019
 we (dad and I) downloaded yolo image detection program, tested a bunch of images, including making a drawing of a person. Predictions took about 25 seconds. That's good. Maybe not fast enough for predators. For all I know, the bobcat might eat the chickens before we can get to it. 
 ![](pews/media/test_images/wade-predictions.jpg)
+followed https://pjreddie.com/darknet/yolo/ but we had a Segmentation Fault. We had to figure out how to fix the segmentation fault. We went to this forum where someone found another repo for yolo where the segmentation was fixed. https://github.com/AlexeyAB/darknet
