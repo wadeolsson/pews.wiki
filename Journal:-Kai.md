@@ -3,3 +3,5 @@ Brainstorm:add drill?,shield?,saw?
 working on body today I think.I have materials, but I don't know.
 camera is active and we took a pic too.
  
+# ## January 26 entry 2
+We now have yolo "you only look once" neural net and identification system.# 
