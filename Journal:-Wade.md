@@ -35,7 +35,9 @@ followed https://pjreddie.com/darknet/yolo/ but we had a Segmentation Fault. We 
 
 ## February 2, 2019
 Griffin and I downloaded a bunch of infra red images of coyotes, bobcats, bears, mountain loins, raccoons and chickens. We downloaded these infrared pictures because we need to train the model on infrared images. So we started downloading infrared pictures and typing the names of what they are in little boxes. The model needs to know where in the image an animal is. So like this is a deer. And it looks at a bunch of deers. so when someone tests the image the model recognizes it and annotates it as a deer. We'll probably finish the annotation by next week. We need to do probably like over 100. Here is the program we used to annotate the images.
+
 ![](pews/media/project_photos/rectlabel_screenshot.png)
+      
 To finish this project we need to:
 - finish annotations
 - train the model
