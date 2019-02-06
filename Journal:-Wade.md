@@ -25,10 +25,23 @@ got camera + pi.
 installed and tested camera. installed NOOBS on pi and did research on neural networks. watched yolo which stands for (you only look once) video.yolo is a neural network (which I've already told you about.)it identifies objects from photos.yolo is not perfect, yolo can have errors (like it says there is a bobcat but it isn't there or the exact opposite, which is when it says their is one but their isn't one.
 
 ## January 22, 2019
-got infra red camera installed. "$%@V^&*$%!" its not working. "FINNALY" got the second camera working, got a picture (I made it look scary.) 
+got infra red camera installed. "$%@V^&*$%!,#%$%$$$$$#^%!!!!!!" its not working. "FINNALY" got the second camera working, got a picture (I made it look scary.) 
 ![](pews/media/project_photos/first-ir-cam-test.jpg)
 
 ## January 25, 2019
 we (dad and I) downloaded yolo image detection program, tested a bunch of images, including making a drawing of a person. Predictions took about 25 seconds. That's good. Maybe not fast enough for predators. For all I know, the bobcat might eat the chickens before we can get to it. 
 ![](pews/media/test_images/wade-predictions.jpg)
 followed https://pjreddie.com/darknet/yolo/ but we had a Segmentation Fault. We had to figure out how to fix the segmentation fault. We went to this forum where someone found another repo for yolo where the segmentation was fixed. https://github.com/AlexeyAB/darknet
+
+## February 2, 2019
+Griffin and I downloaded a bunch of infra red images of coyotes, bobcats, bears, mountain loins, raccoons and chickens. We downloaded these infrared pictures because we need to train the model on infrared images. So we started downloading infrared pictures and typing the names of what they are in little boxes. The model needs to know where in the image an animal is. So like this is a deer. And it looks at a bunch of deers. so when someone tests the image the model recognizes it and annotates it as a deer. We'll probably finish the annotation by next week. We need to do probably like over 100. Here is the program we used to annotate the images.
+![](pews/media/project_photos/rectlabel_screenshot.png)
+To finish this project we need to:
+- finish annotations
+- train the model
+- build a weather protected box for the pi and camera
+- figure out how to send text messages
+- write a program that keeps taking pictures and running the model
+
+## February 3, 2019
+Got touch screen display and started playing around with it. Thats so we can see what the camera is taking a picture of (note to self: do not take a picture of touch screen. otherwise the infrared will reflect off the screen and take a picture of itself. but that's what the camera sees so it's a little bit confusing).
