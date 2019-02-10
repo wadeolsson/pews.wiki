@@ -57,3 +57,5 @@ Procedure:
 ## feb 10, 2019
 
 today we talked about the definition of neural networks and got more photos.
+
+![](pews/media/project_photos/Small_Dog_Big_Bite.jpg)
