@@ -54,3 +54,6 @@ Materials: Raspberry Pi, infrared camera (that is compatible with the Raspberry 
 Procedure: 
 
 
+## feb 10, 2019
+
+today we talked about the definition of neural networks and got more photos.
