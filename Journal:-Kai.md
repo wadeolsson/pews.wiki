@@ -9,3 +9,5 @@ We took a few pictures and made a lot of progress.
 We also started using Dark Net and are going to upload pictures of predators and it will be trained to identify those creates and alert us when they are in the premise of the chickens. 
 
   # February 10 Entry 3
+We have collected images for training the pi we have predators like Bears,Bobcats and more but we also have
+harmless things like house cats, daisy and people.
