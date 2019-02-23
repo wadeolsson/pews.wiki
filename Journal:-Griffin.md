@@ -74,4 +74,6 @@ YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software
 ## YOLO V2 Video
 
 [![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/yolov2.png?raw=true)](https://youtu.be/VOC3huqHrss) ^ click the video image above to see YOLO in action ^
-## Limitations of YOLO
+## Limitations of YOLO:
+
+YOLO has very few limitations, one of them is that it can sometimes be very unsure about what one thing is, but that usually is based of of which YOLO software you are using. Such as: YOLOv1, YOLOv2, or YOLOv3. Usually YOLOv3 works the best though.
