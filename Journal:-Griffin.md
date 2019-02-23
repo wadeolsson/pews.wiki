@@ -80,7 +80,7 @@ YOLO has very few limitations, one of them is that it can sometimes be very unsu
 ## YOLOv3 Research:
 
 
-Compared to other region proposal classification networks (fast RCNN) which will perform detection on various region proposals and thus end up performing prediction multiple times for various regions in an image, Yolo architecture is more like FCNN (##F##ully ##C##onvolutional ##N##eural ##N##etwork) and passes the image (nxn) once through the FCNN and output is (mxm) prediction. This the architecture is splitting the input image in mxm grid and for each grid production 2 bounding boxes and class probabilities for those bounding boxes. Take note that bounding box is more likely to be larger than the grid itself. From paper:
+Compared to other region proposal classification networks (fast RCNN) which will perform detection on various region proposals and thus end up performing prediction multiple times for various regions in an image, Yolo architecture is more like FCNN (**F**ully **C**onvolutional **N**eural **N**etwork) and passes the image (nxn) once through the FCNN and output is (mxm) prediction. This the architecture is splitting the input image in mxm grid and for each grid production 2 bounding boxes and class probabilities for those bounding boxes. Take note that bounding box is more likely to be larger than the grid itself. From paper:
 
 We reframe object detection as a single regression problem, right from image pixels to bounding box coordinates and class probabilities.
 
