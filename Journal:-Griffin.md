@@ -80,6 +80,8 @@ YOLO has very few limitations, one of them is that it can sometimes be very unsu
 #### Neural Networks:
 In order to understand how YOLO works, we need to have an understanding of neural networks. Neural networks have three layers: input, hidden, and output. In our project, the input will be an image taken by an infrared camera. The output will be what YOLO has determined one of the things in the image to be. How YOLO determines that is through a series of weights, which are lines connecting the layers. The weights have numbers on them, which, when the input is put into, multiplies to produce a predicted outcome.
 
+To identify the picture, YOLO is going to label every pixel with 0's and 1's by looking at them from left to right, top to bottom. An output has as many neurons as it has categories, so say we had ten categories,so we should have ten output neurons. Right? Well, it is correct, but why does the computer do it this way? It is because this way allows the computer to give us probabilities that it believe the image belongs to a special category. So that way you get an answer and you are able to also see the options that it thought it could have been.
+
 
 
 
