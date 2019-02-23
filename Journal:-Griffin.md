@@ -70,7 +70,7 @@ Today we planned our project board and printed pictures.
 ## High Level Overview
 YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software for real-time object detection. Essentially, you train a computer to recognize and identify objects when a camera take a video or picture. 
 
-## YOLO V2 Image
+## YOLO V2 Video
 
 [![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/yolov2.png?raw=true)](https://youtu.be/VOC3huqHrss) ^ click the video image above to see YOLO in action ^
 ## Limitations of YOLO:
