@@ -71,5 +71,8 @@ Today we planned our project board and printed pictures.
 ## High Level Overview
 
 
+## YOLO V2 Video
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VOC3huqHrss" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-##Limitations of YOLO
+
+## Limitations of YOLO
