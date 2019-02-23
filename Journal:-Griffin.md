@@ -66,4 +66,10 @@ Today we talked about the definition of neural networks and got more photos.
 Today we planned our project board and printed pictures. 
 
 ## Feb 23, 2019
-YOLO neural network architecture: 
+# YOLO Neural Network Architecture
+
+## High Level Overview
+
+
+
+##Limitations of YOLO
