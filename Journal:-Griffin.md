@@ -69,7 +69,7 @@ Today we planned our project board and printed pictures.
 # YOLO Neural Network Architecture
 
 ## High Level Overview
-
+YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software for real-time object detection. Essentially, you train a computer to recognize and identify objects when a camera take a video or picture. 
 
 ## YOLO V2 Video
 
