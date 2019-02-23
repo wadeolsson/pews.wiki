@@ -54,14 +54,16 @@ Materials: Raspberry Pi, infrared camera (that is compatible with the Raspberry 
 Procedure: 
 
 
-## feb 10, 2019
+## Feb 10, 2019
 
-today we talked about the definition of neural networks and got more photos.
+Today we talked about the definition of neural networks and got more photos.
+![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/download.jpeg?raw=true)
 
-![](pews/media/project_photos/Small_Dog_Big_Bite.jpg)
+![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/Small_Dog_Big_Bite.jpg?raw=true)
 
-![](pews/media/project_photos/download.jpeg)
+## Feb 17, 2019
 
-## feb 17, 2019 
+Today we planned our project board and printed pictures. 
 
-today we planned our project board and printed pictures.
+## Feb 23, 2019
+YOLO neural network architecture
