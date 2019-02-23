@@ -47,7 +47,6 @@ Variables:
 
 Materials: Raspberry Pi, infrared camera (that is compatible with the Raspberry Pi), 
 
-# # # # 
 
 
 
