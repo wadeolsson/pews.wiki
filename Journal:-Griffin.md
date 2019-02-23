@@ -3,7 +3,7 @@
 
 Today we met and discussed how to use Github and the wiki.
 
-Wade,kai,and griffin’s science project
+Wade, Kai, and Griffin’s science project
 
 
 
@@ -65,24 +65,21 @@ Today we talked about the definition of neural networks and got more photos.
 Today we planned our project board and printed pictures. 
 
 ## Feb 23, 2019
-# YOLO Neural Network Architecture
+### YOLO Neural Network Architecture
 
-## High Level Overview
+#### High Level Overview
 YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software for real-time object detection. Essentially, you train a computer to recognize and identify objects when a camera take a video or picture. 
 
-## YOLO V2 Video
+#### YOLO V2 Video
 
 [![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/yolov2.png?raw=true)](https://youtu.be/VOC3huqHrss) ^ click the video image above to see YOLO in action ^
 ## Limitations of YOLO:
 
 YOLO has very few limitations, one of them is that it can sometimes be very unsure about what one thing is, but that usually is based of of which YOLO software you are using. Such as: YOLOv1, YOLOv2, or YOLOv3. Usually YOLOv3 works the best though.
 
-## YOLOv3 Research:
+#### Neural Networks:
+In order to understand how YOLO works, we need to have an understanding of neural networks. Neural networks have three layers: input, hidden, and output. In our project, the input will be an image taken by an infrared camera. The output will be what YOLO has determined one of the things in the image to be. How YOLO determines that is through a series of weights, which are lines connecting the layers. The weights have numbers on them, which, when the input is put into, multiplies to produce a predicted outcome.
 
 
-According to [Manish Chablani](https://towardsdatascience.com/yolo-you-only-look-once-real-time-object-detection-explained-492dc9230006), "Compared to other region proposal classification networks (fast RCNN) which will perform detection on various region proposals and thus end up performing prediction multiple times for various regions in an image, Yolo architecture is more like FCNN (**F**ully **C**onvolutional **N**eural **N**etwork) and passes the image (nxn) once through the FCNN and output is (mxm) prediction."
 
-This the architecture is splitting the input image in mxm grid and for each grid production 2 bounding boxes and class probabilities for those bounding boxes. Take note that bounding box is more likely to be larger than the grid itself. From paper:
-
-We reframe object detection as a single regression problem, right from image pixels to bounding box coordinates and class probabilities.
 
