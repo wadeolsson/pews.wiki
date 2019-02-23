@@ -72,7 +72,6 @@ Today we planned our project board and printed pictures.
 
 
 ## YOLO V2 Video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VOC3huqHrss" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-
+[![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/yolov2.png?raw=true)](https://youtu.be/VOC3huqHrss)
 ## Limitations of YOLO
