@@ -47,3 +47,6 @@ To finish this project we need to:
 
 ## February 3, 2019
 Got touch screen display and started playing around with it. Thats so we can see what the camera is taking a picture of (note to self: do not take a picture of touch screen. otherwise the infrared will reflect off the screen and take a picture of itself. but that's what the camera sees so it's a little bit confusing).
+
+## February 25,2020
+finished annotations, training the model, (we couldn't build a weather protected box for the pi and camera) we have figure out how to send text messages and we still have to write a program that keeps taking pictures and running the model. 8 days ago we had a meeting and we planed out our poster board and what we were going to use.me and my dad (last night) put all the annotations in one file so it could be trained, its actually training right now and is at 4.884689 average loss.
