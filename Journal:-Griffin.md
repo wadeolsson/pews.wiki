@@ -18,7 +18,7 @@ Hypothesis: Our robot will protect pets if goes as planned
 
 
 
-Sources: [![]RaspberryPi.org] 
+Sources:  
 	https://projects.raspberrypi.org/en/projects?hardware%5B%5D=pi-camera, https://opensource.com/resources/raspberry-pi, https://www.raspberrypi.org/help/, https://www.raspberrypi.org/documentation/hardware/
 
 
