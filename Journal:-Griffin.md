@@ -68,14 +68,14 @@ Today we planned our project board and printed pictures.
 ### YOLO Neural Network Architecture
 
 #### High Level Overview
-YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software for real-time object detection. Essentially, you train a computer to recognize and identify objects when a camera take a video or picture. 
+YOLO stands for **Y**ou **O**nly **L**ook **O**nce. It is a open-source software for real-time object detection. Essentially, you train a computer to recognize and identify objects when a camera takes a video or picture. 
 
 #### YOLO V2 Video
 
 [![](https://github.com/wadeolsson/pews/blob/master/media/project_photos/yolov2.png?raw=true)](https://youtu.be/VOC3huqHrss) ^ click the video image above to see YOLO in action ^
 ## Limitations of YOLO:
 
-YOLO has very few limitations, one of them is that it can sometimes be very unsure about what one thing is, but that usually is based of of which YOLO software you are using. Such as: YOLOv1, YOLOv2, or YOLOv3. Usually YOLOv3 works the best though.
+YOLO has very few limitations, one of them is that it can sometimes be very unsure about what one thing is, but that usually is based off of which YOLO software you are using. Such as: YOLOv1, YOLOv2, or YOLOv3. Usually YOLOv3 works the best though.
 
 #### Neural Networks:
 In order to understand how YOLO works, we need to have an understanding of neural networks. Neural networks have three layers: input, hidden, and output. In our project, the input will be an image taken by an infrared camera. The output will be what YOLO has determined one of the things in the image to be. How YOLO determines that is through a series of weights, which are lines connecting the layers. The weights have numbers on them, which, when the input is put into, multiplies to produce a predicted outcome.
