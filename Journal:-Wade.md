@@ -48,5 +48,13 @@ To finish this project we need to:
 ## February 3, 2019
 Got touch screen display and started playing around with it. Thats so we can see what the camera is taking a picture of (note to self: do not take a picture of touch screen. otherwise the infrared will reflect off the screen and take a picture of itself. but that's what the camera sees so it's a little bit confusing).
 
-## February 25,2020
+## February 25, 2019
 finished annotations, training the model, (we couldn't build a weather protected box for the pi and camera) we have figure out how to send text messages and we still have to write a program that keeps taking pictures and running the model. 8 days ago we had a meeting and we planed out our poster board and what we were going to use.me and my dad (last night) put all the annotations in one file so it could be trained, its actually training right now (9:02p.m.) and is at 4.884689 average loss.
+
+# March 1, 2019
+we found out how to send an sms and started programming the model. we sent an sms with a picture in it with twilio. twilio is api for sending messages. 
+
+# March 3, 2019
+the model has bin training for days. We are up to 2197 iterations. It is best if we have 1000 iterations for each class and we have 12 classes. 12,000 iterations is ideal but we have to finish now. 
+
+Imgur API: https://apidocs.imgur.com
