@@ -12,4 +12,4 @@ We also started using Dark Net and are going to upload pictures of predators and
 We have collected images for training the pi we have predators like Bears, Bobcats and more but we also have
 harmless things like house cats, daisy and people.
 
-# February 13 Entry 4 
+
