@@ -57,4 +57,3 @@ we found out how to send an sms and started programming the model. we sent an sm
 # March 3, 2019
 the model has bin training for days. We are up to 2197 iterations. It is best if we have 1000 iterations for each class and we have 12 classes. 12,000 iterations is ideal but we have to finish now. 
 
-Imgur API: https://apidocs.imgur.com, Key: 327e9a6fd44ce72
